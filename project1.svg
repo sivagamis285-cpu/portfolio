@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="380" rx="16" fill="#0f172a"/>
+  <!-- Browser Window Header -->
+  <rect x="20" y="20" width="560" height="40" rx="8" fill="#1e293b"/>
+  <circle cx="45" cy="40" r="6" fill="#ef4444"/>
+  <circle cx="65" cy="40" r="6" fill="#f59e0b"/>
+  <circle cx="85" cy="40" r="6" fill="#10b981"/>
+  <rect x="115" y="30" width="280" height="20" rx="6" fill="#334155"/>
+  <text x="130" y="44" fill="#94a3b8" font-family="monospace" font-size="11">https://sivagami.dev/portfolio</text>
+  <!-- Window Body Layout -->
+  <rect x="20" y="65" width="560" height="295" rx="4" fill="#1e1e2e"/>
+  <!-- Hero banner inside mock -->
+  <rect x="40" y="85" width="520" height="110" rx="10" fill="url(#p1Grad)" opacity="0.85"/>
+  <text x="60" y="130" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="bold">Responsive Portfolio Website</text>
+  <text x="60" y="160" fill="#e0e7ff" font-family="'Segoe UI', sans-serif" font-size="14">Clean, modern showcase with dark mode &amp; smooth animations</text>
+  <!-- Cards Mock -->
+  <rect x="40" y="215" width="160" height="120" rx="8" fill="#2d3748"/>
+  <rect x="55" y="235" width="130" height="12" rx="4" fill="#38bdf8"/>
+  <rect x="55" y="260" width="110" height="8" rx="4" fill="#64748b"/>
+  <rect x="55" y="278" width="90" height="8" rx="4" fill="#64748b"/>
+
+  <rect x="220" y="215" width="160" height="120" rx="8" fill="#2d3748"/>
+  <rect x="235" y="235" width="130" height="12" rx="4" fill="#a855f7"/>
+  <rect x="235" y="260" width="110" height="8" rx="4" fill="#64748b"/>
+  <rect x="235" y="278" width="90" height="8" rx="4" fill="#64748b"/>
+
+  <rect x="400" y="215" width="160" height="120" rx="8" fill="#2d3748"/>
+  <rect x="415" y="235" width="130" height="12" rx="4" fill="#ec4899"/>
+  <rect x="415" y="260" width="110" height="8" rx="4" fill="#64748b"/>
+  <rect x="415" y="278" width="90" height="8" rx="4" fill="#64748b"/>
+</svg>

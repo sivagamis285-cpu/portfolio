@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-color="orange">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <!-- SEO Meta Tags -->
+  <title>Sivagami | Full Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Sivagami, a 3rd Year B.Sc. Computer Science student and aspiring Python Full Stack Developer. Explore skills in Python, JavaScript, MongoDB, Node.js, and projects.">
+  <meta name="keywords"
+    content="Sivagami, Portfolio, Python Full Stack Developer, Computer Science Student, Web Developer, MongoDB, Node.js, Frontend, Backend">
+  <meta name="author" content="Sivagami">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Sivagami | Full Stack Developer">
+  <meta property="og:description"
+    content="Explore my projects, technical skills, education, and certifications in Computer Science and Full Stack Development.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Decorative Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+  <div class="ambient-glow glow-3" aria-hidden="true"></div>
+
+  <!-- ==================== 1. NAVBAR ==================== -->
+  <header class="header" id="header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <!-- Logo / Name -->
+      <a href="#home" class="nav-logo" aria-label="Sivagami Portfolio Home">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Sivagami</span>
+        <span class="logo-slash">/</span>
+        <span class="logo-bracket">&gt;</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+          <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Mobile Theme Color & Resume Link Inside Drawer -->
+        <div class="mobile-nav-cta">
+          <div class="mobile-palette-row">
+            <span class="mobile-palette-label"><i class="fa-solid fa-palette"></i> Theme Color:</span>
+            <div class="theme-palette-pill" role="group" aria-label="Mobile 3 Color Theme Picker">
+              <button class="palette-btn active" data-color="orange" title="Orange Ember Theme" aria-label="Orange Ember Theme">
+                <span class="palette-swatch swatch-orange"></span>
+              </button>
+              <button class="palette-btn" data-color="blue" title="Ocean Blue Theme" aria-label="Ocean Blue Theme">
+                <span class="palette-swatch swatch-blue"></span>
+              </button>
+              <button class="palette-btn" data-color="purple" title="Neon Purple Theme" aria-label="Neon Purple Theme">
+                <span class="palette-swatch swatch-purple"></span>
+              </button>
+            </div>
+          </div>
+          <a href="resume.pdf" download="Sivagami_Resume.pdf" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-file-arrow-down"></i> Resume
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Action Items (Color Palette, Theme Toggle & Hamburger) -->
+      <div class="nav-actions">
+        <!-- 3-Color Theme Palette Picker -->
+        <div class="theme-palette-pill desktop-palette-pill" id="themePalettePill" role="group" aria-label="3 Color Theme Picker">
+          <button class="palette-btn active" data-color="orange" title="Orange Ember Theme" aria-label="Orange Ember Theme">
+            <span class="palette-swatch swatch-orange"></span>
+          </button>
+          <button class="palette-btn" data-color="blue" title="Ocean Blue Theme" aria-label="Ocean Blue Theme">
+            <span class="palette-swatch swatch-blue"></span>
+          </button>
+          <button class="palette-btn" data-color="purple" title="Neon Purple Theme" aria-label="Neon Purple Theme">
+            <span class="palette-swatch swatch-purple"></span>
+          </button>
+        </div>
+
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark and light theme"
+          title="Switch Dark / Light">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <!-- Resume Button (Desktop) -->
+        <a href="resume.pdf" download="Sivagami_Resume.pdf" class="btn btn-outline btn-sm nav-resume-btn"
+          title="Download Resume">
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Resume</span>
+        </a>
+
+        <!-- Hamburger Menu Button -->
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle mobile menu" aria-expanded="false"
+          aria-controls="navMenu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="main">
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="section hero" id="home">
+      <div class="container hero-container">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <!-- Availability Badge -->
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Open to Internship &amp; Developer Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sivagami</span>
+          </h1>
+
+          <h2 class="hero-subtitle">
+            <span class="typewriter-text" id="typewriter">Full Stack Developer</span>
+          </h2>
+
+          <p class="hero-description">
+            Passionate Computer Science student focused on building responsive websites, learning Python full stack
+            development, and creating practical technology solutions.
+          </p>
+
+          <!-- Call to Action Buttons -->
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span>View My Projects</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="hero-socials">
+            <span class="socials-label">Connect with me:</span>
+            <div class="social-links">
+              <!-- EDITABLE: Replace placeholder URLs with your personal profiles -->
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-icon"
+                aria-label="GitHub Profile" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer"
+                class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:your.email@example.com" class="social-icon" aria-label="Email Address" title="Email">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Profile Image Frame -->
+        <div class="hero-visual">
+          <div class="profile-card-wrapper">
+            <!-- Decorative Rotating Ring -->
+            <div class="glow-ring"></div>
+
+            <!-- Profile Image Box -->
+            <div class="profile-image-box">
+              <picture>
+                <source srcset="images/profile.jpg" type="image/jpeg">
+                <img src="images/profile.svg" alt="Sivagami - B.Sc. Computer Science Student" class="profile-img"
+                  id="profileImg" onerror="this.onerror=null; this.src='images/profile.svg';">
+              </picture>
+            </div>
+
+            <!-- Floating Tech Badges -->
+            <div class="floating-badge badge-python" title="Python Full Stack">
+              <i class="fa-brands fa-python"></i>
+              <span>Python</span>
+            </div>
+
+            <div class="floating-badge badge-web" title="Web Development">
+              <i class="fa-brands fa-html5"></i>
+              <span>HTML5 &amp; CSS3</span>
+            </div>
+
+            <div class="floating-badge badge-db" title="Database Management">
+              <i class="fa-solid fa-database"></i>
+              <span>MongoDB</span>
+            </div>
+
+            <div class="floating-badge badge-code" title="Modern JavaScript">
+              <i class="fa-brands fa-js"></i>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="scroll-down" aria-label="Scroll to About Section">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ==================== 3. ABOUT ME ==================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-user"></i> Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">Dedicated student, passionate programmer, and continuous learner</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- About Narrative -->
+          <div class="about-text-column">
+            <h3 class="about-heading">
+              A motivated Computer Science student bridging concepts into real-world applications.
+            </h3>
+
+            <p class="about-paragraph">
+              Hello! I am <strong>Sivagami</strong>, currently pursuing my <strong>B.Sc. in Computer Science (3rd
+                Year)</strong>. I am enthusiastic about software engineering, with a focused career aspiration to become
+              a proficient <strong>Python Full Stack Developer</strong>.
+            </p>
+
+            <p class="about-paragraph">
+              My journey in technology began with understanding how computers process logic and has evolved into
+              building functional web interfaces and database-backed applications. I love solving algorithmic problems,
+              writing clean code, and exploring how modern frontend and backend architectures come together.
+            </p>
+
+            <p class="about-paragraph">
+              I am driven by a <strong>continuous learning mindset</strong>. Rather than memorizing syntax, I believe in
+              learning by doing — experimenting with hands-on projects, understanding core computer science principles,
+              and keeping up-to-date with industry best practices.
+            </p>
+
+            <!-- Areas of Interest Pills -->
+            <div class="about-interests">
+              <h4 class="interests-title">Core Areas of Interest:</h4>
+              <div class="interest-tags">
+                <span class="tag"><i class="fa-solid fa-code"></i> Web Development</span>
+                <span class="tag"><i class="fa-solid fa-layer-group"></i> Full Stack Development</span>
+                <span class="tag"><i class="fa-brands fa-python"></i> Python Development</span>
+                <span class="tag"><i class="fa-solid fa-display"></i> Frontend Development</span>
+                <span class="tag"><i class="fa-solid fa-server"></i> Backend Development</span>
+                <span class="tag"><i class="fa-solid fa-database"></i> Database Management</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Statistics / Key Highlights -->
+          <div class="about-stats-column">
+            <div class="stat-card">
+              <div class="stat-icon-box icon-purple">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">3rd Year</h4>
+                <p class="stat-label">B.Sc. Computer Science</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon-box icon-blue">
+                <i class="fa-solid fa-folder-tree"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">3+</h4>
+                <p class="stat-label">Academic &amp; Self Projects</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon-box icon-pink">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">8+</h4>
+                <p class="stat-label">Core Technical Skills</p>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon-box icon-green">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <div class="stat-info">
+                <h4 class="stat-number">100%</h4>
+                <p class="stat-label">Continuous Learner Mindset</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS SECTION ==================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-gear"></i> Technical Expertise</span>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Technologies and tools I work with and continuously practice</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Frontend -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon-box icon-blue">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Frontend Development</h3>
+                <p class="category-subtitle">Building responsive &amp; interactive interfaces</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-html5 text-orange"></i> HTML5</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-css3-alt text-blue"></i> CSS3</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-js text-yellow"></i> JavaScript</span>
+                  <span class="skill-level-badge level-beginner">Basic / Growing</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-mobile-screen-button text-cyan"></i> Responsive
+                    Design</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Backend -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon-box icon-purple">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Backend Development</h3>
+                <p class="category-subtitle">Server logic, algorithms &amp; APIs</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-python text-yellow"></i> Python</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-node-js text-green"></i> Node.js</span>
+                  <span class="skill-level-badge level-beginner">Basic / Exploring</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 55%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-cubes text-purple"></i> OOP &amp; Logic</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Database -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon-box icon-green">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Database Management</h3>
+                <p class="category-subtitle">Data modeling &amp; query operations</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-leaf text-green"></i> MongoDB</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 70%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-table text-blue"></i> MySQL</span>
+                  <span class="skill-level-badge level-beginner">Basic / Academic</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-diagram-project text-cyan"></i> CRUD Operations</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Version Control -->
+          <div class="skill-category-card">
+            <div class="category-header">
+              <div class="category-icon-box icon-pink">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Tools &amp; Workflow</h3>
+                <p class="category-subtitle">Development ecosystem &amp; version control</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-git-alt text-orange"></i> Git</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-github"></i> GitHub</span>
+                  <span class="skill-level-badge level-intermediate">Intermediate</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-laptop-code text-blue"></i> VS Code</span>
+                  <span class="skill-level-badge level-intermediate">Proficient</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS SECTION ==================== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-laptop-code"></i> Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real-world applications and academic projects I have designed and developed</p>
+        </div>
+
+        <!-- Projects Grid - Projects will be added here -->
+        <div class="projects-grid">
+
+          <!-- Empty State: Coming Soon -->
+          <div class="projects-empty-state" style="grid-column: 1 / -1; text-align: center; padding: 4rem 2rem;">
+            <div style="font-size: 3.5rem; margin-bottom: 1.5rem; opacity: 0.3;">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; opacity: 0.7;">Projects Coming Soon</h3>
+            <p style="max-width: 480px; margin: 0 auto; opacity: 0.5; line-height: 1.7;">
+              I'm currently working on exciting projects. Stay tuned — they'll be showcased here soon!
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. EDUCATION SECTION ==================== -->
+    <section class="section education" id="education">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academic Background</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">Academic qualifications, foundational studies, and current coursework</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline">
+
+            <!-- Timeline Item 1: B.Sc. CS -->
+            <div class="timeline-item">
+              <div class="timeline-dot">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date-badge">2023 - 2026 (Expected)</div>
+                <h3 class="timeline-title">B.Sc. Computer Science</h3>
+                <!-- EDITABLE: Update college name & location -->
+                <p class="timeline-institution">
+                  <i class="fa-solid fa-building-columns"></i> Government Arts College (Autonomous), Kumbakonam
+                </p>
+                <div class="timeline-grade">
+                  <span class="badge-grade"><i class="fa-solid fa-award"></i> Current Status: 3rd Year (Final
+                    Year)</span>
+                  <!-- EDITABLE: Update your CGPA / Percentage -->
+                  <span class="badge-grade"><i class="fa-solid fa-chart-line"></i> CGPA / Percentage: [e.g., 8.5 CGPA /
+                    In Progress]</span>
+                </div>
+                <p class="timeline-details">
+                  Studying foundational computer science principles including Object-Oriented Programming with Python,
+                  Data Structures, Relational Database Management Systems, Web Technologies, and Software Engineering
+                  methodologies.
+                </p>
+              </div>
+            </div>
+
+            <!-- Timeline Item 2: HSC (12th Grade) -->
+            <div class="timeline-item">
+              <div class="timeline-dot">
+                <i class="fa-solid fa-school"></i>
+              </div>
+              <div class="timeline-content">
+                <!-- EDITABLE: Update academic years -->
+                <div class="timeline-date-badge">2022 - 2023</div>
+                <h3 class="timeline-title">Higher Secondary Certificate (HSC — 12th Grade)</h3>
+                <!-- EDITABLE: Update school name & location -->
+                <p class="timeline-institution">
+                  <i class="fa-solid fa-school-flag"></i> Arignar Anna Govt Higher Secondary School, Kumbakonam
+                </p>
+                <div class="timeline-grade">
+                  <!-- EDITABLE: Update stream & percentage -->
+                <span class="badge-grade"><i class="fa-solid fa-book-open"></i> Stream: Computer Science &amp;
+                  Mathematics</span>
+                <span class="badge-grade"><i class="fa-solid fa-percent"></i> Score: [e.g., 85% / Your
+                  Percentage]</span>
+              </div>
+              <p class="timeline-details">
+                Completed Higher Secondary studies with major subjects in Computer Science, Mathematics, Physics, and
+                Chemistry, laying a solid foundation in computational logic.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: SSLC (10th Grade) -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-book-bookmark"></i>
+            </div>
+            <div class="timeline-content">
+              <!-- EDITABLE: Update academic year -->
+              <div class="timeline-date-badge">2020 - 2021</div>
+              <h3 class="timeline-title">Secondary School Leaving Certificate (SSLC — 10th Grade)</h3>
+              <!-- EDITABLE: Update school name & location -->
+              <p class="timeline-institution">
+                <i class="fa-solid fa-school-flag"></i> Vai Govindaswamy Memorial Govt Higher Secondary School, Darasuram
+              </p>
+              <div class="timeline-grade">
+                <!-- EDITABLE: Update percentage -->
+                <span class="badge-grade"><i class="fa-solid fa-percent"></i> Score: [e.g., 90% / Your
+                  Percentage]</span>
+              </div>
+              <p class="timeline-details">
+                Completed general secondary education with strong academic performance in Mathematics and Science.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CERTIFICATIONS SECTION ==================== -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-certificate"></i> Verified Skills</span>
+          <h2 class="section-title">Certifications &amp; <span class="gradient-text">Courses</span></h2>
+          <p class="section-subtitle">Self-paced learning, online certificates, and professional development</p>
+        </div>
+
+        <div class="certifications-grid">
+
+          <!-- Certification Card 1 -->
+          <div class="cert-card">
+            <div class="cert-icon-wrapper icon-yellow">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2024</span>
+              <!-- EDITABLE: Title & Issuing Organization -->
+              <h3 class="cert-title">Python Programming Essentials</h3>
+              <p class="cert-issuer"><i class="fa-solid fa-award"></i> Issued by: [Coursera / Cisco / Editable Org]</p>
+              <p class="cert-description">
+                Comprehensive training on core Python syntax, functions, object-oriented concepts, exception handling,
+                and standard library modules.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <!-- EDITABLE: Replace '#' with your certificate URL or file -->
+              <a href="#" class="btn btn-sm btn-outline"
+                onclick="alert('Placeholder: Replace href in index.html with your actual certificate link or PDF!'); return false;">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- Certification Card 2 -->
+          <div class="cert-card">
+            <div class="cert-icon-wrapper icon-blue">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2024</span>
+              <!-- EDITABLE: Title & Issuing Organization -->
+              <h3 class="cert-title">Responsive Web Design Certification</h3>
+              <p class="cert-issuer"><i class="fa-solid fa-award"></i> Issued by: [freeCodeCamp / Udemy / Editable Org]
+              </p>
+              <p class="cert-description">
+                Hands-on curriculum covering modern HTML5, CSS3, Flexbox, CSS Grid, media queries, accessibility, and
+                mobile-first best practices.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <!-- EDITABLE: Replace '#' with your certificate URL or file -->
+              <a href="#" class="btn btn-sm btn-outline"
+                onclick="alert('Placeholder: Replace href in index.html with your actual certificate link or PDF!'); return false;">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- Certification Card 3 -->
+          <div class="cert-card">
+            <div class="cert-icon-wrapper icon-green">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2024</span>
+              <!-- EDITABLE: Title & Issuing Organization -->
+              <h3 class="cert-title">Database &amp; SQL Foundations</h3>
+              <p class="cert-issuer"><i class="fa-solid fa-award"></i> Issued by: [MongoDB University / HackerRank /
+                Editable Org]</p>
+              <p class="cert-description">
+                Fundamental understanding of relational database models, SQL queries, document store concepts in
+                MongoDB, and basic indexing.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <!-- EDITABLE: Replace '#' with your certificate URL or file -->
+              <a href="#" class="btn btn-sm btn-outline"
+                onclick="alert('Placeholder: Replace href in index.html with your actual certificate link or PDF!'); return false;">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. RESUME CTA SECTION ==================== -->
+    <section class="section resume-section" id="resume">
+      <div class="container">
+        <div class="resume-banner">
+          <div class="resume-decor-circle"></div>
+
+          <div class="resume-content">
+            <span class="resume-badge"><i class="fa-solid fa-file-lines"></i> Curriculum Vitae</span>
+            <h2 class="resume-title">Want to know more about me?</h2>
+            <p class="resume-text">
+              Download my updated resume to view my complete academic records, detailed technical skill ratings, project
+              milestones, and contact information formatted for recruiters.
+            </p>
+
+            <div class="resume-actions">
+              <!-- Download Resume Button -->
+              <a href="resume.pdf" download="Sivagami_Resume.pdf" class="btn btn-primary btn-lg" id="downloadResumeBtn">
+                <i class="fa-solid fa-download"></i>
+                <span>Download Resume (PDF)</span>
+              </a>
+              <!-- View Resume in New Tab -->
+              <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>Preview Resume</span>
+              </a>
+            </div>
+
+            <p class="resume-hint">
+              <i class="fa-solid fa-circle-info"></i> PDF file (~1-2 pages) &bull; Updated for 2026 Opportunities
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CONTACT SECTION ==================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-envelope"></i> Get In Touch</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">Have an internship opportunity, project idea, or question? Let's connect!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Contact Information Cards -->
+          <div class="contact-info-col">
+            <h3 class="contact-subheading">Contact Information</h3>
+            <p class="contact-intro">
+              I am actively looking for internship and entry-level full stack or Python developer opportunities. Feel
+              free to reach out via email, phone, or LinkedIn.
+            </p>
+
+            <div class="contact-cards-list">
+              <!-- Email Card -->
+              <a href="mailto:sivagamis285@gmail.com" class="contact-card">
+                <div class="contact-card-icon icon-purple">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">Email</span>
+                  <span class="contact-card-val">sivagamis285@gmail.com</span>
+                </div>
+                <i class="fa-solid fa-arrow-right contact-card-arrow"></i>
+              </a>
+
+              <!-- Phone Card -->
+              <a href="tel:+916369556039" class="contact-card">
+                <div class="contact-card-icon icon-blue">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">Phone</span>
+                  <span class="contact-card-val">+91 6369556039</span>
+                </div>
+                <i class="fa-solid fa-arrow-right contact-card-arrow"></i>
+              </a>
+
+              <!-- LinkedIn Card -->
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer"
+                class="contact-card">
+                <div class="contact-card-icon icon-blue">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">LinkedIn</span>
+                  <span class="contact-card-val">linkedin.com/in/yourusername</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow"></i>
+              </a>
+
+              <!-- GitHub Card -->
+              <a href="https://github.com/Sivagami-2007" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <div class="contact-card-icon icon-pink">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">GitHub</span>
+                  <span class="contact-card-val">github.com/Sivagami-2007</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-card-arrow"></i>
+              </a>
+
+              <!-- Location Card -->
+              <div class="contact-card">
+                <div class="contact-card-icon icon-green">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-card-content">
+                  <span class="contact-card-label">Location</span>
+                  <!-- EDITABLE: Put your city/state -->
+                  <span class="contact-card-val">Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form -->
+          <div class="contact-form-col">
+            <div class="form-wrapper">
+              <h3 class="contact-subheading">Send a Message</h3>
+              <p class="form-instruction">Fill in the fields below and I'll get back to you promptly.</p>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <!-- Name Field -->
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required
+                      autocomplete="name">
+                  </div>
+                  <span class="error-message" id="nameError">Please enter your name.</span>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com"
+                      required autocomplete="email">
+                  </div>
+                  <span class="error-message" id="emailError">Please enter a valid email address.</span>
+                </div>
+
+                <!-- Subject Field -->
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-tag input-icon"></i>
+                    <input type="text" id="subject" name="subject" class="form-input"
+                      placeholder="Opportunity / Inquiry / Collaboration" required>
+                  </div>
+                  <span class="error-message" id="subjectError">Please enter a subject.</span>
+                </div>
+
+                <!-- Message Field -->
+                <div class="form-group">
+                  <label for="message" class="form-label">Message <span class="required">*</span></label>
+                  <div class="input-with-icon textarea-icon">
+                    <i class="fa-solid fa-comment-dots input-icon"></i>
+                    <textarea id="message" name="message" rows="4" class="form-input form-textarea"
+                      placeholder="Write your message here..." required></textarea>
+                  </div>
+                  <span class="error-message" id="messageError">Please enter your message (minimum 10
+                    characters).</span>
+                </div>
+
+                <!-- Form Notice -->
+                <p class="form-client-note">
+                  <i class="fa-solid fa-shield-halved"></i> Client-side validated form.
+                </p>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                  <span class="btn-text">Send Message</span>
+                  <i class="fa-solid fa-paper-plane btn-icon"></i>
+                </button>
+              </form>
+
+              <!-- Success Alert Message (Hidden by default) -->
+              <div class="form-alert" id="formAlert" role="alert" aria-live="polite">
+                <i class="fa-solid fa-circle-check alert-icon"></i>
+                <div class="alert-text">
+                  <strong id="alertHeading">Thank you!</strong>
+                  <p id="alertBody">Your message has been validated successfully.</p>
+                </div>
+                <button class="alert-close" id="alertCloseBtn" aria-label="Close notification">&times;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 10. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <!-- Footer Brand Column -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name">Sivagami</span>
+          <span class="logo-slash">/</span>
+          <span class="logo-bracket">&gt;</span>
+        </a>
+        <p class="footer-tagline">
+          B.Sc. Computer Science Student &bull; Aspiring Python Full Stack Developer
+        </p>
+      </div>
+
+      <!-- Footer Quick Navigation -->
+      <div class="footer-nav">
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer Social Icons -->
+      <div class="footer-socials">
+        <!-- EDITABLE: Replace placeholder URLs with your accounts -->
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-icon"
+          aria-label="GitHub Profile" title="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="social-icon"
+          aria-label="LinkedIn Profile" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://instagram.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-icon"
+          aria-label="Instagram Profile" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="mailto:your.email@example.com" class="social-icon" aria-label="Email Sivagami" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Footer Copyright Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p class="copyright-text">&copy; 2026 Sivagami. All Rights Reserved.</p>
+        <p class="credit-text">Designed &amp; Developed with <i class="fa-solid fa-heart text-red"></i> for modern
+          careers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
